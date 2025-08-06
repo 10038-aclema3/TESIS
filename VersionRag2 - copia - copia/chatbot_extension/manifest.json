@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Chatbot Clínico Dermatológico",
+  "version": "1.0",
+  "description": "Extensión de Chrome para acceder al chatbot dermatológico en localhost.",
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "chatbot.png"
+    }
+  },
+  "permissions": []
+}
